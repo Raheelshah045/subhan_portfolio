@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Subhan Jamal – Computer Science Student & Tutor</title>
-  <meta name="description" content="Meet Subhan Jamal, a Computer Science student, tutor at MyTutorPod, video editor and freelancer from Karachi, Pakistan." />
+  <title>Subhan Jamal – Business Mindset | Markets & Trading</title>
+  <meta name="description" content="Subhan Jamal is a business-minded Computer Science student from Karachi with a strong interest in stock markets, trading, entrepreneurship and digital business." />
   <link rel="canonical" href="https://subhanjamal.vercel.app/" />
   <meta property="og:url" content="https://subhanjamal.vercel.app/" />
   <meta name="color-scheme" content="dark" />
-  <meta property="og:title" content="Subhan Jamal – Computer Science Student & Tutor" />
-  <meta property="og:description" content="Portfolio of Subhan Jamal, a Computer Science student, tutor, and digital creative from Karachi, Pakistan." />
+  <meta property="og:title" content="Subhan Jamal – Business, Markets & Ideas" />
+  <meta property="og:description" content="A business-minded learner exploring financial markets, entrepreneurship and the role of technology in modern business." />
   <meta name="theme-color" content="#07131d" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -482,6 +482,102 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
 
+  
+    /* ── BUSINESS & MARKETS ART DIRECTION ── */
+    :root {
+      --bg:#10120f; --bg2:rgba(35,39,29,.78); --bg3:#171a14;
+      --border:rgba(195,171,119,.2); --border-soft:rgba(195,171,119,.12);
+      --text:#f5f0e5; --muted:#b0aa98; --accent:#c4a46a; --accent-mid:#a9874d;
+      --card:rgba(38,41,31,.7); --glow:rgba(196,164,106,.11);
+      --blue:#9caa92; --amber:#d7b77e;
+    }
+    body { background:#10120f; background-image:radial-gradient(ellipse at 78% 15%,rgba(157,145,96,.13),transparent 34%),radial-gradient(ellipse at 12% 60%,rgba(92,112,77,.12),transparent 40%),linear-gradient(180deg,#10120f,#171912 54%,#10120f); }
+    body::before { background-image:linear-gradient(rgba(205,190,151,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(205,190,151,.025) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.35),transparent 82%); }
+    nav { background:rgba(16,18,15,.82);border-bottom-color:rgba(195,171,119,.13); }
+    .nav-logo::before { border-color:rgba(196,164,106,.55);color:var(--accent); }
+    .nav-links a::after { background:var(--accent); }
+    .status-pulse { background:#b5bd86;box-shadow:0 0 0 5px rgba(181,189,134,.1),0 0 18px rgba(181,189,134,.5); }
+    .hero-name span { color:#c7a76e; }
+    .btn-primary { background:linear-gradient(135deg,#d0b17a,#a9874d);border-color:#c4a46a;color:#17170f;box-shadow:0 8px 28px rgba(196,164,106,.16); }
+    .btn-primary:hover { background:#dfc28c;border-color:#dfc28c; }
+    .btn-glass { background:rgba(255,255,255,.035);border-color:rgba(195,171,119,.24); }
+    .btn-glass:hover { border-color:rgba(196,164,106,.6);background:rgba(196,164,106,.08); }
+    .hero-visual { min-height:570px;position:relative;display:grid;place-items:center;isolation:isolate;transform:translate3d(var(--mx,0),var(--my,0),0);transition:transform .22s ease-out; }
+    .market-halo { position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(173,150,93,.16),rgba(86,101,67,.09) 45%,transparent 70%);filter:blur(18px); }
+    .market-orbit { position:absolute;width:82%;aspect-ratio:1;border:1px solid rgba(190,169,119,.18);border-radius:50%;transform:rotateX(68deg) rotateZ(-25deg);animation:orbitBreathe 9s ease-in-out infinite; }
+    .market-orbit-b { width:94%;transform:rotateY(67deg) rotateZ(24deg);border-color:rgba(151,165,122,.18);animation-delay:-4s; }
+    .market-board { position:relative;z-index:2;width:min(100%,560px);padding:25px 25px 19px;border:1px solid rgba(204,183,137,.25);border-radius:22px;background:linear-gradient(145deg,rgba(43,45,34,.88),rgba(23,26,20,.88));box-shadow:0 34px 90px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.06);backdrop-filter:blur(20px);animation:sphereFloat 8s ease-in-out infinite; }
+    .market-board-head,.market-board-foot,.chart-axis { display:flex;justify-content:space-between;gap:10px;align-items:center;font:500 .57rem 'DM Mono',monospace;letter-spacing:.11em;color:#a69d83; }
+    .market-board-head i { color:#c7a76e;font-style:normal; }
+    .board-live { display:flex;align-items:center;gap:7px;color:#aab18a; }
+    .board-live b { width:6px;height:6px;border-radius:50%;background:#aab18a;box-shadow:0 0 10px rgba(170,177,138,.65); }
+    .market-board-title { display:flex;justify-content:space-between;align-items:center;margin:28px 0 8px; }
+    .market-board-title small { color:#9e967f;font:500 .58rem 'DM Mono',monospace;letter-spacing:.13em; }
+    .market-board-title h3 { margin-top:5px;color:#f2ead8;font-size:clamp(1.35rem,3vw,1.8rem);letter-spacing:-.06em; }
+    .market-board-title h3 em { color:#d1b27b;font-style:normal; }
+    .board-mark { display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(196,164,106,.35);border-radius:13px;color:#d2b47c;font-size:1.35rem;background:rgba(196,164,106,.08); }
+    .market-chart { width:100%;height:auto;display:block;margin:7px 0 2px;overflow:visible; }
+    .chart-axis { color:#817d6b;font-size:.5rem;padding:0 2px 17px;border-bottom:1px solid rgba(195,171,119,.15); }
+    .market-board-foot { padding-top:15px;color:#c1a675;font-size:.53rem; }
+    .market-float { position:absolute;z-index:3;display:flex;align-items:center;gap:11px;padding:12px 15px;border:1px solid rgba(204,183,137,.22);border-radius:14px;background:rgba(30,33,25,.88);box-shadow:0 18px 48px rgba(0,0,0,.28);backdrop-filter:blur(18px);animation:cardDrift 6s ease-in-out infinite; }
+    .market-float b { display:block;color:#eee5d3;font:600 .62rem 'DM Mono',monospace;letter-spacing:.09em; }
+    .market-float small { display:block;margin-top:3px;color:#a49c87;font-size:.67rem; }
+    .float-stamp { display:grid;place-items:center;width:32px;height:32px;border-radius:10px;color:#d7ba84;background:rgba(196,164,106,.11);font:500 .7rem 'DM Mono',monospace; }
+    .float-psx { top:8%;left:-2%; }
+    .float-fx { right:-3%;top:45%;animation-delay:-2s; }
+    .float-crypto { bottom:8%;left:1%;animation-delay:-4s; }
+    .visual-caption { color:#8f8a77;font: .59rem 'DM Mono',monospace;letter-spacing:.08em; }
+    .visual-caption span { color:#d0b17a; }
+    .section-kicker,.panel-index { color:#c8a96f; }
+    .section-title em { color:#c8a96f; }
+    .glass-panel { background:linear-gradient(145deg,rgba(43,45,34,.8),rgba(24,27,21,.76));border-color:rgba(195,171,119,.19); }
+    .about-lead p { color:#b7b09e; }
+    .about-lead strong { color:#f0e7d5; }
+    .interest-card { background:rgba(35,38,29,.7);border-color:rgba(195,171,119,.14); }
+    .interest-card:hover { border-color:rgba(196,164,106,.44);background:rgba(47,49,37,.9); }
+    .interest-symbol { color:#c8a96f;background:rgba(196,164,106,.12); }
+    .interest-markets .interest-symbol { color:#d9bb83;background:rgba(196,164,106,.13); }
+    .interest-creative .interest-symbol { color:#b4bd8b;background:rgba(151,165,122,.13); }
+    .interest-tech .interest-symbol { color:#a9b8ad;background:rgba(151,165,162,.1); }
+    .interest-card small { color:#a69b7f; }
+    .interest-card h3 { color:#f0e7d5; }
+    .interest-card p { color:#aaa38f; }
+    .timeline::before { background:linear-gradient(to bottom,#c4a46a,rgba(151,165,122,.12)); }
+    .timeline-item { background:rgba(34,37,28,.68);border-color:rgba(195,171,119,.15); }
+    .timeline-dot { border-color:#c4a46a; }
+    .timeline-item.visible .timeline-dot { background:#c4a46a;box-shadow:0 0 0 5px rgba(196,164,106,.1),0 0 20px rgba(196,164,106,.28); }
+    .timeline-company { color:#d4b77e;background:rgba(196,164,106,.09);border-color:rgba(196,164,106,.2); }
+    .timeline-list li { color:#b0aa98; }
+    .timeline-list li::before { color:#c4a46a; }
+    .skill-card,.edu-card { background:linear-gradient(145deg,rgba(43,45,34,.78),rgba(24,27,21,.8));border-color:rgba(195,171,119,.15); }
+    .skill-card:hover,.edu-card:hover { border-color:rgba(196,164,106,.42); }
+    .skill-tag { color:#d2b47c;background:rgba(196,164,106,.09);border-color:rgba(196,164,106,.2); }
+    .skill-tag.rose { color:#c7c69a;background:rgba(151,165,122,.1);border-color:rgba(151,165,122,.22); }
+    .skill-tag.warm { color:#e0bd84;background:rgba(196,164,106,.09);border-color:rgba(196,164,106,.2); }
+    .edu-school { color:#c6a76d; }
+    .contact-detail-icon { background:rgba(35,39,29,.8); }
+    footer { background:#0d100c;border-top-color:rgba(195,171,119,.15); }
+    .footer-social { background:rgba(255,255,255,.035);border-color:rgba(195,171,119,.16); }
+    @media(max-width:900px) {
+      .hero-grid { grid-template-columns:1fr;gap:8px; }
+      .hero-visual { min-height:500px;margin:-5px auto 0;width:min(100%,620px); }
+      .about-layout { grid-template-columns:1fr; }
+    }
+    @media(max-width:600px) {
+      .hero-visual { min-height:390px;margin-top:4px; }
+      .market-board { padding:18px 15px 14px;border-radius:17px;width:96%; }
+      .market-board-title { margin-top:20px; }
+      .market-float { padding:9px 10px;gap:8px; }
+      .market-float b { font-size:.52rem; }
+      .market-float small { font-size:.58rem; }
+      .float-stamp { width:27px;height:27px; }
+      .float-psx { top:2%;left:-1%; }
+      .float-fx { right:-1%;top:47%; }
+      .float-crypto { bottom:3%;left:0; }
+      .market-board-foot,.chart-axis { font-size:.44rem; }
+      .nav-links.open { background:rgba(16,18,15,.98); }
+    }
+
   </style>
 <script type="application/ld+json">
 {
@@ -491,6 +587,7 @@
   "url": "https://subhanjamal.vercel.app/",
   "email": "mailto:syedsubhanshah2454@gmail.com",
   "jobTitle": "Computer Science Student and Tutor",
+  "description": "Business-minded learner interested in entrepreneurship, financial markets, stocks and trading.",
   "sameAs": [
     "https://www.linkedin.com/in/hafiz-subhan-shah-56a72328b",
     "https://www.instagram.com/subhanshah841"
@@ -505,8 +602,8 @@
     <a href="#" class="nav-logo">Subhan Jamal</a>
     <div class="nav-links" id="navLinks">
       <a href="#about-info" onclick="closeMenu()">About</a>
+      <a href="#skills" onclick="closeMenu()">Markets & Business</a>
       <a href="#experience" onclick="closeMenu()">Experience</a>
-      <a href="#skills" onclick="closeMenu()">Skills</a>
       <a href="#education" onclick="closeMenu()">Education</a>
       <a href="#contact" onclick="closeMenu()">Contact</a>
     </div>
@@ -518,10 +615,10 @@
 <section class="hero" id="about">
   <div class="hero-grid container">
     <div class="hero-copy">
-      <div class="hero-eyebrow"><span class="status-pulse"></span> KARACHI, PAKISTAN <span class="eyebrow-divider">/</span> STUDENT · TUTOR · CREATIVE</div>
+      <div class="hero-eyebrow"><span class="status-pulse"></span> KARACHI, PAKISTAN <span class="eyebrow-divider">/</span> BUSINESS · MARKETS · IDEAS</div>
       <h1 class="hero-name">Subhan<br><span>Jamal.</span></h1>
       <div class="hero-typewriter"><span id="tw-text"></span><span class="cursor"></span></div>
-      <p class="hero-desc">Curious about how technology, business and people connect. Studying Computer Science while teaching, creating digital content and exploring new ideas.</p>
+      <p class="hero-desc">Business-minded and curious about how markets move, ideas grow and opportunities take shape. Exploring stocks, trading and entrepreneurship, with technology as a tool along the way.</p>
       <div class="hero-cta">
         <a href="#experience" class="btn btn-primary">Explore my work <span aria-hidden="true">↗</span></a>
         <a href="mailto:syedsubhanshah2454@gmail.com" class="btn btn-glass"><span class="mail-icon" aria-hidden="true">✉</span> Get in touch</a>
@@ -532,48 +629,28 @@
         <a href="https://wa.me/923180127691" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
       </div>
     </div>
-    <div class="hero-visual" aria-label="An abstract network illustration representing learning, creativity and technology">
-      <div class="visual-glow"></div>
-      <div class="visual-orbit orbit-one"></div>
-      <div class="visual-orbit orbit-two"></div>
-      <div class="visual-orbit orbit-three"></div>
-      <svg class="network-sphere" viewBox="0 0 560 560" role="img" aria-hidden="true">
-        <defs>
-          <radialGradient id="sphereFill" cx="35%" cy="28%" r="75%">
-            <stop offset="0%" stop-color="#4ce0c1" stop-opacity=".22"/>
-            <stop offset="55%" stop-color="#528cff" stop-opacity=".09"/>
-            <stop offset="100%" stop-color="#07131d" stop-opacity="0"/>
-          </radialGradient>
-          <linearGradient id="sphereStroke" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#4ce0c1" stop-opacity=".9"/>
-            <stop offset="100%" stop-color="#7fa6ff" stop-opacity=".35"/>
-          </linearGradient>
-        </defs>
-        <circle cx="280" cy="280" r="194" fill="url(#sphereFill)" stroke="url(#sphereStroke)" stroke-opacity=".35"/>
-        <ellipse cx="280" cy="280" rx="194" ry="72" fill="none" stroke="#72a9ff" stroke-opacity=".5" transform="rotate(-34 280 280)"/>
-        <ellipse cx="280" cy="280" rx="194" ry="108" fill="none" stroke="#4ce0c1" stroke-opacity=".35" transform="rotate(54 280 280)"/>
-        <ellipse cx="280" cy="280" rx="194" ry="148" fill="none" stroke="#4ce0c1" stroke-opacity=".22" transform="rotate(112 280 280)"/>
-        <path d="M112 190 L190 142 L272 182 L366 130 L438 210 L396 300 L450 376 L350 425 L270 372 L172 420 L118 330 Z" fill="none" stroke="#4ce0c1" stroke-opacity=".48" stroke-width="1.2"/>
-        <path d="M190 142 L205 260 L112 190 M205 260 L272 182 L366 130 M205 260 L280 330 L396 300 L438 210 M280 330 L350 425 L450 376 M172 420 L205 260 L118 330 M272 182 L280 330 L366 130 M118 330 L280 330 L350 425" fill="none" stroke="#7fa6ff" stroke-opacity=".45" stroke-width="1.1"/>
-        <path d="M112 190 Q270 50 438 210 T450 376 Q280 510 118 330" fill="none" stroke="#4ce0c1" stroke-opacity=".2" stroke-width="1.4"/>
-        <g fill="#4ce0c1">
-          <circle cx="112" cy="190" r="5"/><circle cx="190" cy="142" r="4"/><circle cx="272" cy="182" r="6"/>
-          <circle cx="366" cy="130" r="5"/><circle cx="438" cy="210" r="4"/><circle cx="396" cy="300" r="6"/>
-          <circle cx="450" cy="376" r="4"/><circle cx="350" cy="425" r="5"/><circle cx="270" cy="372" r="4"/>
-          <circle cx="172" cy="420" r="5"/><circle cx="118" cy="330" r="4"/><circle cx="205" cy="260" r="7"/>
-        </g>
-        <g fill="#ffb36b">
-          <circle cx="280" cy="330" r="5"/><circle cx="320" cy="105" r="3.5"/><circle cx="470" cy="285" r="3.5"/>
-        </g>
-        <circle cx="280" cy="280" r="64" fill="#0d2430" fill-opacity=".72" stroke="#4ce0c1" stroke-opacity=".5"/>
-        <circle cx="280" cy="280" r="52" fill="none" stroke="#4ce0c1" stroke-opacity=".18" stroke-dasharray="3 7"/>
-        <text x="280" y="275" text-anchor="middle" fill="#f3fffc" font-family="Manrope, sans-serif" font-size="13" font-weight="800" letter-spacing="3">STAY</text>
-        <text x="280" y="296" text-anchor="middle" fill="#4ce0c1" font-family="Manrope, sans-serif" font-size="13" font-weight="800" letter-spacing="3">CURIOUS</text>
-      </svg>
-      <div class="float-card float-card-top"><span class="float-icon mint">⌘</span><span><b>TECHNOLOGY</b><small>Learn · Explore</small></span></div>
-      <div class="float-card float-card-right"><span class="float-icon blue">↗</span><span><b>MARKETS</b><small>Observe · Understand</small></span></div>
-      <div class="float-card float-card-bottom"><span class="float-icon amber">✎</span><span><b>TEACHING</b><small>Share · Support</small></span></div>
-      <div class="visual-caption"><span>FIG. 01</span> A curious mind, always in motion</div>
+    <div class="hero-visual market-visual" aria-label="Abstract financial market visual with a rising market chart and market interest labels">
+      <div class="market-halo"></div>
+      <div class="market-orbit market-orbit-a"></div>
+      <div class="market-orbit market-orbit-b"></div>
+      <div class="market-board">
+        <div class="market-board-head"><span>MARKET JOURNAL <i> / 001</i></span><span class="board-live"><b></b> LEARNING MODE</span></div>
+        <div class="market-board-title"><div><small>FOLLOWING THE BIG PICTURE</small><h3>Markets &amp; <em>Momentum.</em></h3></div><span class="board-mark">↗</span></div>
+        <svg class="market-chart" viewBox="0 0 560 250" role="img" aria-label="Decorative rising and falling market chart">
+          <defs><linearGradient id="chartArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b78b50" stop-opacity=".27"/><stop offset="100%" stop-color="#b78b50" stop-opacity="0"/></linearGradient><linearGradient id="chartLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#a9ad75"/><stop offset="100%" stop-color="#e0b77b"/></linearGradient></defs>
+          <g stroke="#d5c5a3" stroke-opacity=".12" stroke-width="1"><path d="M0 40H560M0 90H560M0 140H560M0 190H560"/><path d="M70 0V220M170 0V220M270 0V220M370 0V220M470 0V220"/></g>
+          <path d="M0 176 L42 160 L78 172 L116 124 L153 145 L190 108 L225 132 L265 91 L300 111 L340 70 L376 91 L415 50 L450 68 L490 30 L530 47 L560 19 L560 220 L0 220Z" fill="url(#chartArea)"/>
+          <path d="M0 176 L42 160 L78 172 L116 124 L153 145 L190 108 L225 132 L265 91 L300 111 L340 70 L376 91 L415 50 L450 68 L490 30 L530 47 L560 19" fill="none" stroke="url(#chartLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g stroke="#a9ad75" stroke-width="3" stroke-linecap="round"><path d="M42 145V184M78 150V191M116 108V147M153 126V161M190 89V127M225 111V149M265 73V111M300 89V127M340 52V91M376 71V107M415 32V69M450 48V83M490 12V52M530 28V67"/></g>
+          <circle cx="560" cy="19" r="6" fill="#e0b77b"/><circle cx="560" cy="19" r="13" fill="none" stroke="#e0b77b" stroke-opacity=".35"/>
+        </svg>
+        <div class="chart-axis"><span>RESEARCH</span><span>DISCIPLINE</span><span>LONG-TERM VIEW</span></div>
+        <div class="market-board-foot"><span>OBSERVE THE MARKET.</span><span>UNDERSTAND THE WHY.</span></div>
+      </div>
+      <div class="market-float float-psx"><span class="float-stamp">01</span><span><b>PSX / EQUITIES</b><small>Stocks &amp; companies</small></span></div>
+      <div class="market-float float-fx"><span class="float-stamp">02</span><span><b>FOREX</b><small>Currencies &amp; macro</small></span></div>
+      <div class="market-float float-crypto"><span class="float-stamp">03</span><span><b>DIGITAL ASSETS</b><small>Crypto markets</small></span></div>
+      <div class="visual-caption"><span>FIG. 01</span> Curiosity before conviction</div>
     </div>
     <div class="hero-scroll"><span>SCROLL TO EXPLORE</span><i></i></div>
   </div>
@@ -584,19 +661,19 @@
   <div class="container">
     <div class="section-heading">
       <span class="section-kicker">01 / A LITTLE INTRODUCTION</span>
-      <h2 class="section-title">More than one<br><em>interest.</em></h2>
+      <h2 class="section-title">Business first.<br><em>Curiosity always.</em></h2>
     </div>
     <div class="about-layout">
       <div class="about-lead glass-panel">
         <span class="panel-index">ABOUT SUBHAN</span>
-        <p>I am a <strong>Computer Science student</strong> drawn to technology, entrepreneurship and the way ideas become useful products or businesses.</p>
-        <p>Outside my studies, I work across <strong>tutoring, video editing, freelancing and business development</strong>. Teaching has helped me value patience, clear communication and consistent progress.</p>
-        <p>I am also learning about financial markets, including the <strong>Pakistan Stock Exchange, Forex and cryptocurrency</strong> — with curiosity first and a long-term learning mindset.</p>
+        <p>I am a <strong>business-minded learner</strong> interested in entrepreneurship, commercial thinking and how people identify and build opportunities.</p>
+        <p>My strongest personal interest is in <strong>financial markets and trading</strong> — following stocks, the Pakistan Stock Exchange, Forex and digital assets to understand what moves markets and why.</p>
+        <p>Technology and Computer Science are part of my toolkit, not my whole identity. Alongside this, my experience in <strong>tutoring, freelancing, video editing and business development</strong> keeps me connected to people and practical work.</p>
       </div>
       <div class="about-side">
-        <div class="interest-card interest-tech"><span class="interest-symbol">⌘</span><div><small>01 — EXPLORE</small><h3>Technology & ideas</h3><p>Computer Science, digital tools and entrepreneurship.</p></div></div>
-        <div class="interest-card interest-creative"><span class="interest-symbol">✳</span><div><small>02 — CREATE</small><h3>Creative work</h3><p>Video editing, freelancing and business development.</p></div></div>
-        <div class="interest-card interest-markets"><span class="interest-symbol">↗</span><div><small>03 — LEARN</small><h3>Financial markets</h3><p>PSX, Forex and cryptocurrency markets.</p></div></div>
+        <div class="interest-card interest-markets"><span class="interest-symbol">↗</span><div><small>01 — PRIMARY INTEREST</small><h3>Stocks & trading</h3><p>PSX, company research and market behaviour.</p></div></div>
+        <div class="interest-card interest-creative"><span class="interest-symbol">◒</span><div><small>02 — OPPORTUNITY</small><h3>Business & entrepreneurship</h3><p>Ideas, business development and commercial thinking.</p></div></div>
+        <div class="interest-card interest-tech"><span class="interest-symbol">⌘</span><div><small>03 — SUPPORTING INTEREST</small><h3>Technology</h3><p>Computer Science and digital tools that enable ideas.</p></div></div>
       </div>
     </div>
   </div>
@@ -653,49 +730,27 @@
 <!-- SKILLS -->
 <section id="skills" style="padding-top:80px;">
   <div class="container">
-    <h2 class="section-title">Skills & Interests</h2>
+    <h2 class="section-title">What I’m Exploring</h2>
     <div class="skills-grid">
-      <div class="skill-card">
-        <div class="skill-card-icon">🎓</div>
-        <div class="skill-card-title">Academic & Technology</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Computer Science</span>
-          <span class="skill-tag">Technology</span>
-          <span class="skill-tag">Entrepreneurship</span>
-          <span class="skill-tag">Continuous Learning</span>
-        </div>
+      <div class="skill-card market-skill-card">
+        <div class="skill-card-icon">↗</div>
+        <div class="skill-card-title">Stocks & Equity Markets</div>
+        <div class="skill-tags"><span class="skill-tag rose">Pakistan Stock Exchange</span><span class="skill-tag rose">KTrade</span><span class="skill-tag rose">Company Research</span><span class="skill-tag rose">Market Behaviour</span></div>
+      </div>
+      <div class="skill-card market-skill-card">
+        <div class="skill-card-icon">◒</div>
+        <div class="skill-card-title">Trading & Digital Assets</div>
+        <div class="skill-tags"><span class="skill-tag warm">Forex</span><span class="skill-tag warm">Exness</span><span class="skill-tag warm">Vantage</span><span class="skill-tag warm">Crypto</span><span class="skill-tag warm">Binance</span></div>
       </div>
       <div class="skill-card">
-        <div class="skill-card-icon">🎬</div>
-        <div class="skill-card-title">Creative & Digital Work</div>
-        <div class="skill-tags">
-          <span class="skill-tag warm">Video Editing</span>
-          <span class="skill-tag warm">Freelancing</span>
-          <span class="skill-tag warm">Digital Content</span>
-          <span class="skill-tag warm">Business Development</span>
-        </div>
+        <div class="skill-card-icon">◈</div>
+        <div class="skill-card-title">Business & Creative Work</div>
+        <div class="skill-tags"><span class="skill-tag">Entrepreneurship</span><span class="skill-tag">Business Development</span><span class="skill-tag">Freelancing</span><span class="skill-tag">Video Editing</span></div>
       </div>
       <div class="skill-card">
-        <div class="skill-card-icon">📖</div>
-        <div class="skill-card-title">Teaching</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Quran Teaching</span>
-          <span class="skill-tag">Tajweed</span>
-          <span class="skill-tag">Communication</span>
-          <span class="skill-tag">Student Support</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-icon">📊</div>
-        <div class="skill-card-title">Financial Markets</div>
-        <div class="skill-tags">
-          <span class="skill-tag rose">PSX / KTrade</span>
-          <span class="skill-tag rose">Forex</span>
-          <span class="skill-tag rose">Exness</span>
-          <span class="skill-tag rose">Vantage</span>
-          <span class="skill-tag rose">Cryptocurrency</span>
-          <span class="skill-tag rose">Binance</span>
-        </div>
+        <div class="skill-card-icon">⌘</div>
+        <div class="skill-card-title">Learning & Communication</div>
+        <div class="skill-tags"><span class="skill-tag">Computer Science</span><span class="skill-tag">Digital Tools</span><span class="skill-tag">Tutoring</span><span class="skill-tag">Quran Teaching</span><span class="skill-tag">Communication</span></div>
       </div>
     </div>
   </div>
@@ -801,7 +856,7 @@
   function toggleMenu() { navLinks.classList.toggle('open'); }
   function closeMenu() { navLinks.classList.remove('open'); }
 
-  const lines = ['Computer Science Student','Tutor at MyTutorPod','Video Editor & Freelancer','Curious about Business'];
+  const lines = ['Business-minded Learner','Stocks & Trading Enthusiast','Exploring Financial Markets','Entrepreneurship & Ideas'];
   let li = 0, ci = 0, deleting = false;
   const tw = document.getElementById('tw-text');
   function type() {
