@@ -1,0 +1,3 @@
+import "./globals.css";
+export const metadata={title:"Subhan Jamal | Business, Markets & Trading",description:"Subhan Jamal is a business-minded Computer Science student from Karachi interested in financial markets, trading and entrepreneurship.",metadataBase:new URL("https://subhanjamal.vercel.app"),alternates:{canonical:"/"},openGraph:{title:"Subhan Jamal | Business, Markets & Ideas",description:"Exploring financial markets, entrepreneurship and business.",url:"/",type:"website"},robots:{index:true,follow:true}};
+export default function RootLayout({children}){return <html lang="en"><body>{children}</body></html>}
